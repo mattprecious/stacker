@@ -86,7 +86,7 @@ function build() {
 	make -j$CMAKE_BUILD_PARALLEL_LEVEL install
 	popd
 
-	LIBGIT_VERSION="2.0.0-rc.1"
+	LIBGIT_VERSION="2.0.0"
 
   curl -L https://github.com/libgit2/libgit2/archive/refs/tags/v$LIBGIT_VERSION.zip > libgit2.zip
   # unzip can't handle the encoding of one of the test files/folders and tar won't extract zip files
