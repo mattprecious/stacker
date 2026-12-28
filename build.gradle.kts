@@ -44,7 +44,6 @@ tasks.withType<CInteropProcess>().configureEach {
 
 kotlin {
 	macosArm64()
-	macosX64()
 
 	sourceSets {
 		configureEach {
